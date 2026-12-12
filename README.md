@@ -54,6 +54,4 @@ I am currently building my skills in:
 ## 🤝 Connect with Me
 
 - [GitHub](https://github.com/2000bera)  
-- [LinkedIn](https://www.linkedin.com/in/layolabera/)  
-- [Email Me](berayola@outlook.com)  
-- [Facebook](https://www.facebook.com/layola.bera)
+- [LinkedIn](https://www.linkedin.com/in/layolabera/)
