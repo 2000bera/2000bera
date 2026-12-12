@@ -14,7 +14,7 @@ I am currently building my skills in:
 4. **Neworking** - Cisco Packet Tracer (Networking)
 
 **Qualification:**
-- **BSc in Computer Science and Electronics** (Completed at NWU)  
+- **BSc with Computer Science and Electronics** (Completed at NWU)  
 
 **Courses & Certificates:**  
 - **Python for Data Science & Machine Learning** (Udemy)
