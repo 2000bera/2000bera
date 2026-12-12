@@ -14,7 +14,7 @@ I am currently building my skills in:
 4. **Neworking** - Cisco Packet Tracer (Networking)
 
 **Qualification:**
-- **BSc in Computer Science and Electronics** (in progress at NWU)  
+- **BSc in Computer Science and Electronics** (Completed at NWU)  
 
 **Courses & Certificates:**  
 - **Python for Data Science & Machine Learning** (Udemy)
@@ -42,6 +42,7 @@ I am currently building my skills in:
 
 | Project | Tools | Status |
 |---------|-------|--------|
+| [AI-Powered WhatsApp Chatbot](https://github.com/2000bera/ai-whatsapp-automation) | n8n (AI Agent) | Public |
 | [Finance SQL Analysis](https://github.com/2000bera/Finance_SQL_Analysis) | Tableau | Public |
 | [Finance Pandas Analysis](https://github.com/2000bera/Finance_Pandas_Analysis) | Python(Pandas) | Public |
 | [Health Insurance Data Analysis](https://github.com/2000bera/Health_Insurance_Power_BI) | Excel | Public |
@@ -54,5 +55,5 @@ I am currently building my skills in:
 
 - [GitHub](https://github.com/2000bera)  
 - [LinkedIn](https://www.linkedin.com/in/layolabera/)  
-- [WhatsApp](#)  
+- [Email Me](berayola@outlook.com)  
 - [Facebook](https://www.facebook.com/layola.bera)
